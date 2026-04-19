@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard – Real-Time URL Security Analyzer",
+  "description": "A full-stack machine learning application that analyzes URLs in real-time to detect phishing attempts using a Random Forest classifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
